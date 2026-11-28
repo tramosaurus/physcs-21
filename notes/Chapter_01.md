@@ -1,4 +1,8 @@
-# Chapter 1: Units, Physical Quantities, and Vectors
+---
+title: "Chapter 1: Units Physical Quantities, and Vectors"
+date: "2026-11-19"
+author: "T. Dang"
+---
 
 ## Table of Contents
 
@@ -12,7 +16,7 @@
 
 ### What is Physics?
 - Physics is experimental
-- This means you can put them into practice. If you get stuckl - try doing an exprerient at home.
+- This means you can put them into practice. If you get stuck - try doing an expreriment at home.
 
 ### Semester Roadmap
  (Insert picture later)
@@ -107,7 +111,7 @@ Less common are British or Imperial units. we don't use them in physics often, b
 
 ### What are the sizes of the circles?
 
-![The image shows a ruler between two circles. The left circle is very clear, while the right circle is very blurry, making it hard to distinguish the size of the circle. The background of the image is gridded like graph paper.](/ch-01/1-5-01-circles.png)
+![The image shows a ruler between two circles. The left circle is very clear, while the right circle is very blurry, making it hard to distinguish the size of the circle. The background of the image is gridded like graph paper.](/ch-01/1-5-01-circles.png){: width="300px"}
 
 - One of the difficult parts about experimentation is _defining_ a measurement. The size of the blurry circle is dependent on how you define the term "circle." This is called a "problem of definition."
 - It's important to have clear, reasonable definitions to avoid over- or underestimating a measurement.
