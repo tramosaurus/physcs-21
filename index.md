@@ -10,20 +10,20 @@ author: "T. Dang"
 
 ## Homework Answers
 
-- Chapter 1 (answers | hints)
-- Chapter 2 (answers | hints)
-- Chapter 3 (answers | hints)
-- Chapter 4 (answers | hints)
-- Chapter 5 (answers | hints)
-- Chapter 6 (answers | hints)
-- Chapter 7 (answers | hints)
-- Chapter 8 (answers | hints)
-- Chapter 9 (answers | hints)
-- Chapter 10 (answers | hints)
-- Chapter 11 (answers | hints)
-- Chapter 12 (answers | hints)
-- Chapter 13 (answers | hints)
-- Chapter 14 (answers | hints)
+- Chapter 1 (answers) (hints)
+- Chapter 2 (answers) (hints)
+- Chapter 3 (answers) (hints)
+- Chapter 4 (answers) (hints)
+- Chapter 5 (answers) (hints)
+- Chapter 6 (answers) (hints)
+- Chapter 7 (answers) (hints)
+- Chapter 8 (answers) (hints)
+- Chapter 9 (answers) (hints)
+- Chapter 10 (answers) (hints)
+- Chapter 11 (answers) (hints)
+- Chapter 12 (answers) (hints)
+- Chapter 13 (answers) (hints)
+- Chapter 14 (answers) (hints)
 
 ## Chapter Notes
 - Chapter 1
