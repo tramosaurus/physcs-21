@@ -4,7 +4,7 @@ description: Physics 21 Course Materials
 url: "https://tramosaurus.github.io"
 baseurl: "/physcs-21"
 
-remote_theme: tramosaurus/teaching-template
+remote_theme: tramosaurus/teaching-theme
 
 repository: tramosaurus/physcs-21
 
