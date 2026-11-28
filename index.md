@@ -10,7 +10,7 @@ author: "T. Dang"
 
 ## Homework Answers
 
-- Chapter 1 (answers) (hints)
+- Chapter 1 ([answers](/answers/ch-01-answers.md)) (hints)
 - Chapter 2 (answers) (hints)
 - Chapter 3 (answers) (hints)
 - Chapter 4 (answers) (hints)
@@ -26,7 +26,7 @@ author: "T. Dang"
 - Chapter 14 (answers) (hints)
 
 ## Chapter Notes
-- Chapter 1
+- [Chapter 1](/notes/Chapter_01.md)
 - Chapter 2
 - Chapter 3
 - Chapter 4
